@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Augusto Melo Ribeiro · projetos de IA no quadro-negro</title>
-<meta name="description" content="Portfólio de Augusto Melo Ribeiro, estagiário de IA e ex-professor de Matemática. Cinco projetos explicados passo a passo: sistemas multiagente com RAG, análise de dados conversacional, tutor de matemática, machine learning e microsserviços.">
-<meta property="og:title" content="Augusto Melo Ribeiro · projetos de IA no quadro-negro">
+<title>Augusto Melo Ribeiro · projetos de dados e IA</title>
+<meta name="description" content="Portfólio de Augusto Melo Ribeiro: cinco projetos de dados e IA explicados passo a passo, com o problema, como funciona e o que ele fez em cada um.">
+<meta property="og:title" content="Augusto Melo Ribeiro · projetos de dados e IA">
 <meta property="og:description" content="Cinco projetos explicados como numa aula: o problema, o quadro, o passo a passo e o que eu fiz.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#1b3328">
@@ -43,16 +43,46 @@
   <!-- ===================== ABERTURA ===================== -->
   <section class="hero">
     <div class="wrap">
-      <h1>Oi, eu sou o Augusto.</h1>
-      <p class="lead">Fui professor de Matemática e hoje construo sistemas de IA. Vou explicar cada projeto como numa aula: no quadro, um passo de cada vez.</p>
-      <p class="small">Sou estagiário de IA na ValePay, estudo Ciência de Dados e IA na PUC-Campinas (formatura prevista em julho de 2027) e estou aberto a oportunidades em IA, machine learning, análise de dados e engenharia de dados.</p>
-      <ul class="index" id="projetos" aria-label="Os cinco projetos">
-        <li><a href="#assistente">Assistente multiagente<small>agentes + RAG</small></a></li>
-        <li><a href="#nexo">NEXO<small>conversar com planilhas</small></a></li>
-        <li><a href="#mathclass">MathClass<small>tutor com foto</small></a></li>
-        <li><a href="#credito">Score de crédito<small>machine learning</small></a></li>
-        <li><a href="#logistica">Logística<small>microsserviços</small></a></li>
-      </ul>
+      <p class="kicker">Augusto Melo Ribeiro · Dados e IA</p>
+      <h1>Projetos de dados e IA</h1>
+      <p class="lead">Cada projeto no quadro: o problema, como funciona e o que eu fiz.</p>
+      <div class="cards" id="projetos" aria-label="Os cinco projetos">
+        <article class="card">
+          <p class="kind">Agentes + RAG · desafio técnico</p>
+          <h2>Assistente multiagente</h2>
+          <p class="res">Responde só com os dados da empresa e confere cada número antes de mostrar. 342 testes automatizados.</p>
+          <div class="chips"><span>Python</span><span>FastAPI</span><span>Gemini API</span></div>
+          <p class="acts"><a href="#assistente">Ver explicação</a><a href="https://github.com/rguto11/areco-multi-agent-assistant" target="_blank" rel="noopener">Código ↗</a></p>
+        </article>
+        <article class="card">
+          <p class="kind">Analytics com LLM · TCC em grupo</p>
+          <h2>NEXO</h2>
+          <p class="res">Análise de planilhas em português: o modelo interpreta o pedido e o código faz a conta. Cerca de 390 testes.</p>
+          <div class="chips"><span>Python</span><span>Pandas</span><span>Plotly</span></div>
+          <p class="acts"><a href="#nexo">Ver explicação</a><a href="mailto:rguto11@gmail.com?subject=Demonstra%C3%A7%C3%A3o%20do%20NEXO">Pedir demonstração ↗</a></p>
+        </article>
+        <article class="card">
+          <p class="kind">IA multimodal · projeto pessoal</p>
+          <h2>MathClass</h2>
+          <p class="res">Tutor de matemática que entende a foto da conta no caderno e só fala de matemática.</p>
+          <div class="chips"><span>Gemini API</span><span>Streamlit</span><span>Prompt</span></div>
+          <p class="acts"><a href="#mathclass">Ver explicação</a><a href="https://github.com/rguto11/MathClass" target="_blank" rel="noopener">Código ↗</a></p>
+        </article>
+        <article class="card">
+          <p class="kind">Machine learning · projeto final do curso</p>
+          <h2>Score de crédito</h2>
+          <p class="res">Random Forest com 77,6% de acurácia, contra 54,1% do modelo de referência. Trabalho em grupo de 4.</p>
+          <div class="chips"><span>Scikit-learn</span><span>XGBoost</span><span>Streamlit</span></div>
+          <p class="acts"><a href="#credito">Ver explicação</a><a href="https://github.com/rguto11/ProjetoFinal" target="_blank" rel="noopener">Código ↗</a></p>
+        </article>
+        <article class="card">
+          <p class="kind">Microsserviços · KPIs de entrega</p>
+          <h2>Logística urbana</h2>
+          <p class="res">Três serviços que calculam pontualidade, atrasos e custo por km e sobem com um único comando. Dados sintéticos.</p>
+          <div class="chips"><span>PostgreSQL</span><span>Docker Compose</span><span>Pytest</span></div>
+          <p class="acts"><a href="#logistica">Ver explicação</a><a href="https://github.com/rguto11/projeto-logistica" target="_blank" rel="noopener">Código ↗</a></p>
+        </article>
+      </div>
       <p class="cta">
         <a class="btn" href="https://github.com/rguto11" target="_blank" rel="noopener">GitHub</a>
         <a class="btn ghost" href="https://linkedin.com/in/rguto11" target="_blank" rel="noopener">LinkedIn</a>
@@ -69,8 +99,8 @@
       <p class="say">Uma pergunta, vários especialistas. Quem deve responder?</p>
 
       <h3>O problema</h3>
-      <p>Numa empresa, a informação fica espalhada: os números estão em planilhas de finanças, as regras estão em documentos de políticas e as reclamações estão na ouvidoria. Quem pergunta não sabe onde olhar. E um chatbot genérico pode inventar um número que parece certo.</p>
-      <p>O desafio era construir um assistente que descobre sozinho de que assunto é a pergunta, responde só com base nos dados da empresa e mostra de onde tirou a resposta.</p>
+      <p>Numa empresa, a informação fica espalhada: números nas planilhas de finanças, regras nos documentos de políticas, reclamações na ouvidoria. Quem pergunta não sabe onde olhar, e um chatbot genérico pode inventar um número que parece certo.</p>
+      <p>O desafio era um assistente que descobre o assunto da pergunta, responde só com os dados da empresa e mostra de onde tirou a resposta.</p>
 
       <div class="board-wrap"><svg class="board" id="b-assistente" viewBox="0 0 820 340" role="img" aria-label="Quadro: a pergunta chega ao orquestrador, que a encaminha a um de três agentes: financeiro, informações internas ou ouvidoria."></svg></div>
 
@@ -110,12 +140,12 @@
   <!-- ===================== 2. NEXO ===================== -->
   <section class="proj" id="nexo">
     <div class="wrap">
-      <p class="tag">TCC · PUC-Campinas · desenvolvimento individual · código privado</p>
+      <p class="tag">TCC em grupo · PUC-Campinas · código escrito por mim · código privado</p>
       <h2>NEXO: conversar com seus dados</h2>
       <p class="say">O modelo entende o pedido. Quem faz a conta é o código.</p>
 
       <h3>O problema</h3>
-      <p>Muita gente tem uma planilha cheia de dados e não sabe programar nem usar ferramentas de análise. Perguntar a um chatbot é fácil, mas modelos de linguagem erram contas. O NEXO deixa a pessoa enviar um CSV ou Excel e analisar os dados em português, com resultados em que dá para confiar.</p>
+      <p>Muita gente tem uma planilha cheia de dados e não sabe programar nem usar ferramentas de análise. Perguntar a um chatbot é fácil, mas modelos de linguagem erram contas. No NEXO, a pessoa envia um CSV ou Excel e analisa os dados em português, com resultados em que dá para confiar.</p>
 
       <div class="board-wrap"><svg class="board" id="b-nexo" viewBox="0 0 820 400" role="img" aria-label="Quadro: a planilha entra, o orquestrador coordena os agentes de dados, análise e visualização, que usam ferramentas determinísticas; o modelo só interpreta o pedido."></svg></div>
 
@@ -131,7 +161,7 @@
 
       <h3>O que eu fiz</h3>
       <div class="mine">
-        <p>Estou desenvolvendo o NEXO sozinho: o código dos agentes, do orquestrador e dos testes é todo meu.</p>
+        <p>O NEXO é o TCC de um grupo de 3 alunos. Eu escrevi o código: os agentes, o orquestrador e os testes.</p>
       </div>
 
       <h3>Como sei que funciona</h3>
@@ -153,7 +183,7 @@
       <p class="say">Um professor que entende a foto do caderno.</p>
 
       <h3>O problema</h3>
-      <p>O projeto nasceu da minha experiência como professor: eu não consigo estar presente o tempo todo, e queria que o aluno tivesse ajuda com a matemática mesmo quando eu não estou por perto. Um tutor de IA serve se ele só fala de matemática, entende a conta que o aluno escreveu no caderno e explica no nível certo.</p>
+      <p>Como professor, eu não conseguia estar presente o tempo todo. Queria que o aluno tivesse ajuda com a matemática mesmo quando eu não estivesse por perto. Para isso, o tutor precisa falar só de matemática, entender a conta que o aluno escreveu no caderno e explicar no nível certo.</p>
 
       <div class="board-wrap"><svg class="board" id="b-mathclass" viewBox="0 0 820 370" role="img" aria-label="Quadro: texto ou foto do exercício chegam ao MathClass, que usa o Gemini com as regras do professor e o histórico da conversa; há dois modos, tutor e corretor; a saída é a explicação."></svg></div>
 
@@ -162,15 +192,14 @@
         <li><b>O aluno escolhe o tipo de professor.</b> O <i>tutor</i> explica passo a passo. O <i>corretor</i> explica rápido, para não perder tempo.</li>
         <li><b>Escreve a dúvida ou envia uma foto da conta no caderno.</b> O modelo (Gemini 2.5 Flash) entende texto e imagem.</li>
         <li><b>O app monta a instrução completa.</b> Junta as regras do professor escolhido, toda a conversa até ali (o histórico) e, por último, a foto. Assim a resposta faz sentido no contexto.</li>
-        <li><b>O modelo só fala de matemática.</b> A instrução manda recusar qualquer outro assunto, e a recusa tem humor.
-          <span class="ex">"Eu sou um professor de matemática, vc vai perder muita aura perguntando isso pra mim."</span></li>
+        <li><b>O modelo só fala de matemática.</b> A instrução manda recusar qualquer outro assunto e levar o aluno de volta ao exercício.</li>
         <li><b>Um botão limpa a conversa</b> para o aluno começar uma dúvida nova.</li>
       </ol>
 
       <h3>O que eu fiz</h3>
       <div class="mine">
         <p>Fiz o aplicativo inteiro: a interface em Streamlit, as instruções de cada professor (engenharia de prompt), o histórico da conversa e o envio de foto para o modelo.</p>
-        <p>É um projeto pequeno e sem testes automatizados. Ele mostra a minha motivação com ensino e como eu uso um modelo multimodal.</p>
+        <p>É um projeto pequeno e sem testes automatizados. Ele mostra como eu uso um modelo multimodal e a minha motivação com o ensino.</p>
       </div>
 
       <div class="chips"><span>Python</span><span>Gemini API</span><span>Streamlit</span><span>Engenharia de prompt</span></div>
@@ -188,8 +217,8 @@
       <p class="say">Quem é bom pagador? Deixe os dados responderem.</p>
 
       <h3>O problema</h3>
-      <p>Um banco precisa decidir como tratar cada cliente de cartão de crédito, e para isso classifica o score de cada um. Com o histórico de milhares de clientes (renda, atrasos, dívidas, uso do cartão), um modelo de machine learning aprende a classificar o score em três faixas.</p>
-      <p>Era o projeto final do curso de Data Science da Digital House. O enunciado pedia escolher um problema de machine learning, comparar modelos, ajustar os parâmetros, montar um pipeline, analisar a importância das variáveis, guardar o melhor modelo e apresentar o resultado a um público não técnico.</p>
+      <p>Um banco precisa decidir como tratar cada cliente de cartão de crédito e, para isso, classifica o score de cada um. Com o histórico de milhares de clientes (renda, atrasos, dívidas, uso do cartão), um modelo de machine learning aprende a separar o score em três faixas.</p>
+      <p>Foi o projeto final do curso de Data Science da Digital House: escolher um problema, comparar modelos, ajustar parâmetros, analisar a importância das variáveis, guardar o melhor modelo e apresentar o resultado a um público não técnico.</p>
 
       <div class="board-wrap"><svg class="board" id="b-credito" viewBox="0 0 820 385" role="img" aria-label="Quadro: o fluxo vai dos dados à limpeza, escolha de variáveis, seis modelos comparados e um app; abaixo, um gráfico de barras com a acurácia: Random Forest 0,776, Extra Trees 0,768, XGBoost 0,751, Stacking 0,745, rede neural 0,715 e modelo de referência 0,541."></svg></div>
 
@@ -227,7 +256,7 @@
       <p class="say">Três serviços pequenos, cada um com uma função.</p>
 
       <h3>O problema</h3>
-      <p>Uma transportadora precisa saber se as entregas chegam no prazo, quanto custam e quais motoristas se destacam. O projeto simula isso com dados sintéticos (20 motoristas, 12 veículos e 400 entregas) e divide o sistema em três serviços independentes que conversam por HTTP. O objetivo da atividade era mostrar uma arquitetura de microsserviços funcionando de ponta a ponta.</p>
+      <p>Uma transportadora precisa saber se as entregas chegam no prazo, quanto custam e quais motoristas se destacam. O projeto simula isso com dados sintéticos (20 motoristas, 12 veículos e 400 entregas) e divide o sistema em três serviços independentes que conversam por HTTP. A atividade pedia uma arquitetura de microsserviços funcionando de ponta a ponta.</p>
 
       <div class="board-wrap"><svg class="board" id="b-logistica" viewBox="0 0 820 340" role="img" aria-label="Quadro: o serviço de relatório consulta o de processamento, que consulta o de dados, que usa o banco PostgreSQL; abaixo, os tempos limite de cada camada e a regra de cálculo do atraso."></svg></div>
 
@@ -261,8 +290,8 @@
       <h2>De onde eu venho</h2>
       <div class="board-wrap"><svg class="board" id="b-caminho" viewBox="0 0 820 230" role="img" aria-label="Linha do tempo: professor de matemática em 2021, estágio de BI em 2024, estágio de IA em 2026 e formatura prevista em 2027."></svg></div>
       <ul style="max-width:46em;padding-left:20px">
-        <li><b>ValePay</b> (desde mai/2026), estagiário de IA: plataforma de analytics com 14 domínios de negócio, chat analítico com LLM, modelo de churn com LightGBM e pipeline de ML agendado. Os projetos da empresa são confidenciais, por isso não há código público.</li>
-        <li><b>Ceva Saúde Animal</b> (mar/2024 a mai/2026), estagiário e depois analista de BI Jr.: pipelines ETL em Python, dashboards em Power BI e estudos para a diretoria.</li>
+        <li><b>ValePay</b> (desde mai/2026), estagiário de IA: consultas SQL sobre transações, análise de Lifetime Value, dashboard em Streamlit, chat com LLM que consulta os dados, modelo de churn e pipeline agendado. Evoluí uma plataforma de analytics que já existia como protótipo. Os projetos da empresa são confidenciais, por isso não há código público.</li>
+        <li><b>Ceva Saúde Animal</b> (mar/2024 a mai/2026), estagiário e depois analista de BI Jr.: dashboards e KPIs de vendas, market share e preços em Power BI e Excel, pipelines ETL em Python e estudos para a diretoria e o time comercial.</li>
         <li><b>Professor de Matemática</b> (2021) e licenciado em Matemática pela PUC-Campinas (2020).</li>
         <li><b>Ciência de Dados e IA</b>, PUC-Campinas, formatura prevista em julho de 2027.</li>
       </ul>
@@ -274,10 +303,10 @@
     <div class="wrap">
       <h2>Habilidades</h2>
       <div class="skills">
+        <div><h3>Dados e BI</h3><p>SQL, PostgreSQL, MySQL, Pandas, NumPy, ETL, KPIs, Power BI, Excel avançado, Power Query, VBA, Streamlit, Plotly</p></div>
         <div><h3>LLMs e IA generativa</h3><p>OpenAI API, Gemini API, Ollama, LangChain, engenharia de prompt, tool calling, saídas estruturadas, RAG, embeddings, Text-to-SQL, sistemas multiagente</p></div>
         <div><h3>Machine learning</h3><p>Scikit-learn, LightGBM, XGBoost, CatBoost, K-Means, PCA, Optuna, feature engineering, predição de churn</p></div>
-        <div><h3>Engenharia</h3><p>Python, FastAPI, APIs REST, Pydantic, SQLAlchemy, Pytest, Git, Docker, CI/CD com GitHub Actions</p></div>
-        <div><h3>Dados e BI</h3><p>SQL, PostgreSQL, MySQL, Redis, Pandas, NumPy, ETL, Streamlit, Plotly, Power BI, Excel avançado, Power Query, VBA</p></div>
+        <div><h3>Engenharia</h3><p>Python, FastAPI, APIs REST, Pydantic, SQLAlchemy, Redis, Pytest, Git, Docker, CI/CD com GitHub Actions</p></div>
       </div>
       <p style="color:var(--soft)">Idiomas: português (nativo) e inglês (intermediário, com leitura técnica e documentação).</p>
     </div>

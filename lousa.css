@@ -35,6 +35,16 @@ h1,h2,h3,.hand{font-family:var(--hand);font-weight:400}
 .index a{display:block;border:2px solid rgba(255,255,255,.35);border-radius:10px;padding:6px 14px;text-decoration:none;color:var(--chalk);font-family:var(--hand);font-size:16px;transition:.2s}
 .index a:hover{border-color:var(--yellow);color:var(--yellow);transform:rotate(-1.2deg)}
 .index small{display:block;font-family:var(--body);color:var(--soft);font-size:12.5px}
+.hero .kicker{color:var(--blue);font-size:14px;letter-spacing:.07em;text-transform:uppercase;margin:0 0 8px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px;margin:0 0 28px}
+.card{display:flex;flex-direction:column;border:2px solid rgba(255,255,255,.22);border-radius:14px;padding:16px 18px;background:rgba(0,0,0,.12)}
+.card:hover{border-color:var(--yellow)}
+.card .kind{color:var(--blue);font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;margin:0 0 4px}
+.card h2{font-size:25px;line-height:1.2;color:var(--yellow);margin:0 0 8px}
+.card .res{margin:0 0 4px;font-size:15.5px;color:var(--text)}
+.card .chips{margin:10px 0 0}
+.card .chips span{font-size:13px;padding:0 10px}
+.card .acts{display:flex;flex-wrap:wrap;gap:6px 18px;margin:auto 0 0;padding-top:14px;font-weight:600;font-size:15px}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
 .btn{display:inline-block;color:var(--board);background:var(--yellow);text-decoration:none;font-weight:700;padding:9px 20px;border-radius:9px;border:2px solid var(--yellow)}
 .btn.ghost{background:transparent;color:var(--yellow)}
